@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desa Senden - Profil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-container">
+                <img src="assets/gambar/logo-desa.png" alt="Logo">
+                <div class="logo-text"><h1>DESA SENDEN</h1><p>Kec. Ngawen, Kab. Klaten</p></div>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="profil.html" class="active">Profil</a></li>
+                    <li><a href="potensi.html">Potensi</a></li>
+                    <li><a href="kegiatan.html">Kegiatan</a></li>
+                    <li><a href="lokasi.html">Lokasi</a></li>
+                    <li><a href="unduh.html">Unduhan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-section">
+        <h2 class="section-title">Profil Desa</h2>
+        <div class="accordion-container">
+            <div>
+                <button class="btn-toggle" onclick="toggleAccordion(this)">Visi Desa Senden</button>
+                <div class="content-panel"><div class="content-body"><p>“NGUPOYO BARENG WARGO SUPOYO DESO BISO TUMOTO” </p></div></div>
+            </div>
+            <div>
+                <button class="btn-toggle" onclick="toggleAccordion(this)">Misi Desa Senden</button>
+                <div class="content-panel">
+                    <div class="content-body">
+                        <ul> /* membuat daftar point bulat*/
+                            <li>Mewujudkan keamanan dan ketertiban di lingkungan desa Senden</li>
+                            <li>Meningkatkan kesehatan, kebersihan desa serta mengusahakan Jaminan Kesehatan Masyarakat melalui program pemerintah</li>
+                            <li>Mewujudkan dan meningkatkan serta meneruskan tata kelola pemerintah Desa yang baik</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <button class="btn-toggle" onclick="toggleAccordion(this)">Data Penduduk</button>
+                <div class="content-panel">
+                    <div class="content-body">
+                        <p>Berikut adalah rincian data demografi jumlah penduduk Desa Senden berdasarkan jenis kelamin:</p>
+                        
+                        <table class="table-penduduk">
+                            <thead>
+                                <tr> 
+                                    <th>Jenis Kelamin</th>
+                                    <th>Jumlah Jiwa</th>
+                                    <th>Persentase</th> 
+                                </tr>
+                            </thead>
+                            <tbody> 
+                                <tr>
+                                    <td>Laki-laki</td>
+                                    <td>1.649 Jiwa</td>
+                                    <td>49.52%</td>
+                                </tr>
+                                <tr>
+                                    <td>Perempuan</td>
+                                    <td>1.681 Jiwa</td>
+                                    <td>50.48%</td>
+                                </tr>
+                                <tr class="row-total">
+                                    <td>Total Penduduk</td>
+                                    <td>3.330 Jiwa</td>
+                                    <td>100%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer><p>© 2026 Pemerintah Desa Senden, Ngawen, Klaten.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

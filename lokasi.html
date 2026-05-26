@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desa Senden - Lokasi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS Tambahan Khusus Halaman Ini untuk Membuat Maps Menjadi Full Width */
+        .map-full-box { 
+            width: 100%;
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-top: 20px;
+        }
+
+        .map-full-box h3 {
+            margin-bottom: 20px; 
+            color: #2c3e50;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .map-iframe-container {
+            width: 100%;
+            height: 550px; 
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .map-iframe-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-container">
+                <img src="assets/gambar/logo-desa.png" alt="Logo">
+                <div class="logo-text"><h1>DESA SENDEN</h1><p>Kec. Ngawen, Kab. Klaten</p></div>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="potensi.html">Potensi</a></li>
+                    <li><a href="kegiatan.html">Kegiatan</a></li>
+                    <li><a href="lokasi.html" class="active">Lokasi</a></li>
+                    <li><a href="unduh.html">Unduhan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-section">
+        <h2 class="section-title">Lokasi Desa Senden</h2>
+        
+        <div class="map-full-box">
+            <h3>Peta Digital Wilayah Desa</h3>
+            <div class="map-iframe-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15816.666249914833!2d110.58434680879946!3d-7.665215668631168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a4413988647fb%3A0xc6c764e43e2e4284!2sSenden%2C%20Kec.%20Ngawen%2C%20Kabupaten%20Klaten%2C%20Jawa%20Tengah!5e0!3m2!1sid!2sid!4v1716628000000!5m2!1sid!2sid" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer><p>© 2026 Pemerintah Desa Senden, Ngawen, Klaten.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

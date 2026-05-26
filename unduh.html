@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desa Senden - Unduhan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-container">
+                <img src="assets/gambar/logo-desa.png" alt="Logo">
+                <div class="logo-text"><h1>DESA SENDEN</h1><p>Kec. Ngawen, Kab. Klaten</p></div>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="potensi.html">Potensi</a></li>
+                    <li><a href="kegiatan.html">Kegiatan</a></li>
+                    <li><a href="lokasi.html">Lokasi</a></li>
+                    <li><a href="unduh.html" class="active">Unduhan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-section">
+        <h2 class="section-title">Pusat Unduhan Digital</h2>3
+        <div class="download-grid"> 
+
+            <div class="download-card">
+                <div class="download-icon">📄</div>
+                <h3>Flyer Event Desa</h3>
+                <p>Panduan kegiatan yang ada di Desa Senden</p>
+                <a href="assets/gambar/flyer-event.jpg" download="flyer-event.jpg" onclick="downloadflyer()" class="btn-download">Unduh File</a>
+            </div>
+            
+            <div class="download-card">
+                <div class="download-icon">📄</div> 
+                <h3>Flyer Potensi Desa</h3>
+                <p>Panduan potensi yang ada di Desa Senden</p>
+                <a href="assets/gambar/flyer-potensi.jpg" download="flyer-potensi.jpg" onclick="downloadflyer()" class="btn-download">Unduh File</a>
+            </div>
+            
+            <div class="download-card">
+                <div class="download-icon">✉️</div>
+                <h3>Surat Pengumuman</h3>
+                <p>Format resmi pengumuman desa.</p>
+                <a href="assets/surat/pengumuman.pdf" download="pengumuman.pdf" class="btn-download">Unduh File</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer><p>© 2026 Pemerintah Desa Senden, Ngawen, Klaten.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
